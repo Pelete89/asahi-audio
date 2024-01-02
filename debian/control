@@ -16,7 +16,7 @@ Depends: ${misc:Depends},
  ${shlibs:Depends},
  pipewire (>= 0.3.81),
  wireplumber (>= 0.4.15-2~),
- lsp-plugins-lv2
+ lsp-plugins-lv2 (>= 1.2.14)
 Recommends: bankstown-lv2, speakersafetyd
 Description: PipeWire DSP profiles for Apple Silicon machines
  PipeWire and WirePlumber DSP profiles and configurations to
