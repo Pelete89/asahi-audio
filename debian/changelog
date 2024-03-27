@@ -1,3 +1,9 @@
+asahi-audio (1.7-2) unstable; urgency=medium
+
+  * Restrict to wireplumber < 0.5.0 because of API incompatibility
+
+ -- Tobias Heider <me@tobhe.de>  Wed, 27 Mar 2024 17:54:45 +0100
+
 asahi-audio (1.7-1) unstable; urgency=medium
 
   * Version lsp-plugins-lv2 dep to >= 1.2.14
