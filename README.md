@@ -11,7 +11,7 @@ of asahi-audio. As such, development has been split across two branches to maint
 with systems using WirePlumber 0.4.x and prior. The **main** branch will track WirePlumber
 upstream, and the **compat/1.x** branch will maintain support for WirePlumber 0.4.x.
 
-**You are currently on the compat/1.x branch**.
+**You are currently on the main branch**.
 
 Fixes for machines already supported will be backported to new 1.x releases until near the
 end of 2024. After this point, no more 1.x releases will be made, and support for machines
@@ -32,9 +32,9 @@ using WirePlumber 0.4.x will end.
 ### Dependencies
 * speakersafetyd
 * linux-asahi 6.6-11 or above (see notes)
-* PipeWire 0.3.85 or above
-* WirePlumber 0.4.16 or above
-* Bankstown 1.0 or above
+* PipeWire 1.0 or above
+* WirePlumber 0.5.2 or above
+* Bankstown 1.1.0 or above
 * LSP Plugins 1.0.20 or above (only the LV2 set of plugins are used)
 
 **Notes**: Due to a critical bug in lsp-plugins speaker are enabled via
