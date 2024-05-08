@@ -1,7 +1,10 @@
 Source: asahi-audio
 Section: sound
 Priority: optional
-Maintainer: Tobias Heider <me@tobhe.de>
+Maintainer: Debian Bananas Team <team+bananas@tracker.debian.org>
+Uploaders:
+ Tobias Heider <me@tobhe.de>,
+ Andreas Henriksson <andreas@fatal.se>,
 Build-Depends: debhelper-compat (= 13)
 Standards-Version: 4.6.2
 Homepage: https://github.com/AsahiLinux/asahi-audio
