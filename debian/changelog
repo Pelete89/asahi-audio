@@ -1,3 +1,9 @@
+asahi-audio (2.2-1) UNRELEASED; urgency=medium
+
+  * New upstream release.
+
+ -- NoisyCoil <noisycoil@tutanota.com>  Thu, 23 May 2024 21:53:36 +0200
+
 asahi-audio (2.1-1.1) unstable; urgency=medium
 
   * Non-maintainer upload.
