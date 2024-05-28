@@ -1,8 +1,12 @@
-asahi-audio (2.2-1) UNRELEASED; urgency=medium
+asahi-audio (2.2-1) unstable; urgency=medium
 
+  [ NoisyCoil ]
   * New upstream release.
 
- -- NoisyCoil <noisycoil@tutanota.com>  Thu, 23 May 2024 21:53:36 +0200
+  [ Tobias Heider]
+  * Drop Andreas from Uploaders 
+
+ -- Tobias Heider <me@tobhe.de>  Tue, 28 May 2024 17:01:44 +0200
 
 asahi-audio (2.1-1.1) unstable; urgency=medium
 
