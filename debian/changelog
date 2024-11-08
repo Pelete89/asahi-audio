@@ -1,3 +1,10 @@
+asahi-audio (2.4-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+
+ -- Andreas Henriksson <andreas@fatal.se>  Fri, 08 Nov 2024 20:11:01 +0100
+
 asahi-audio (2.3-1) unstable; urgency=medium
 
   [ NoisyCoil ]
