@@ -11,7 +11,7 @@ asahi-audio (2.2-1) unstable; urgency=medium
   * New upstream release.
 
   [ Tobias Heider]
-  * Drop Andreas from Uploaders 
+  * Drop Andreas from Uploaders
 
  -- Tobias Heider <me@tobhe.de>  Tue, 28 May 2024 17:01:44 +0200
 
