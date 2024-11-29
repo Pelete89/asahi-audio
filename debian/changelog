@@ -1,8 +1,12 @@
-asahi-audio (2.5-1) UNRELEASED; urgency=medium
+asahi-audio (2.5-1) unstable; urgency=medium
 
+  * Team upload.
+
+  [ NoisyCoil ]
   * New upstream release.
+    - fixes compatibility problem with pipewire 1.2.7
 
- -- NoisyCoil <noisycoil@tutanota.com>  Fri, 29 Nov 2024 15:24:49 +0100
+ -- Andreas Henriksson <andreas@fatal.se>  Fri, 29 Nov 2024 15:50:13 +0100
 
 asahi-audio (2.4-1) unstable; urgency=medium
 
