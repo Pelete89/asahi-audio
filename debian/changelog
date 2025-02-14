@@ -1,3 +1,11 @@
+asahi-audio (3.0-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Recommend triforce-lv2
+
+ -- Andreas Henriksson <andreas@fatal.se>  Fri, 14 Feb 2025 13:37:21 +0100
+
 asahi-audio (2.5-1) unstable; urgency=medium
 
   * Team upload.
