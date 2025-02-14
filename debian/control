@@ -19,7 +19,7 @@ Depends: ${misc:Depends},
  pipewire (>= 0.3.85),
  wireplumber (>= 0.5.0),
  lsp-plugins-lv2 (>= 1.2.14)
-Recommends: bankstown-lv2, speakersafetyd, alsa-ucm-conf-asahi
+Recommends: bankstown-lv2, triforce-lv2, speakersafetyd, alsa-ucm-conf-asahi
 Description: PipeWire DSP profiles for Apple Silicon machines
  PipeWire and WirePlumber DSP profiles and configurations to
  drive the speaker arrays in Apple Silicon laptops and desktops.
