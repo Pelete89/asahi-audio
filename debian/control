@@ -4,7 +4,8 @@ Priority: optional
 Maintainer: Debian Bananas Team <team+bananas@tracker.debian.org>
 Uploaders:
  Tobias Heider <me@tobhe.de>,
-Build-Depends: debhelper-compat (= 13)
+Build-Depends:
+ debhelper-compat (= 13),
 Standards-Version: 4.6.2
 Homepage: https://github.com/AsahiLinux/asahi-audio
 Vcs-Browser: https://salsa.debian.org/bananas-team/asahi-audio
@@ -14,12 +15,17 @@ Rules-Requires-Root: no
 Package: asahi-audio
 Architecture: all
 Multi-Arch: foreign
-Depends: ${misc:Depends},
- ${shlibs:Depends},
+Depends:
+ bankstown-lv2,
+ lsp-plugins-lv2 (>= 1.2.14),
  pipewire (>= 0.3.85),
+ triforce-lv2,
  wireplumber (>= 0.5.0),
- lsp-plugins-lv2 (>= 1.2.14)
-Recommends: bankstown-lv2, triforce-lv2, speakersafetyd, alsa-ucm-conf-asahi
+ ${misc:Depends},
+ ${shlibs:Depends},
+Recommends:
+ alsa-ucm-conf-asahi,
+ speakersafetyd,
 Description: PipeWire DSP profiles for Apple Silicon machines
  PipeWire and WirePlumber DSP profiles and configurations to
  drive the speaker arrays in Apple Silicon laptops and desktops.
