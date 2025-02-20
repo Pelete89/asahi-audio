@@ -1,12 +1,13 @@
-asahi-audio (3.0-2) UNRELEASED; urgency=medium
+asahi-audio (3.0-2) unstable; urgency=medium
 
+  [ NoisyCoil ]
   * d/control:
     - depend on bankstown-lv2 and triforce-lv2 instead of
       recommending them
     - bump Standards-Version to 4.7.1.0
   * Add upstream metadata
 
- -- NoisyCoil <noisycoil@tutanota.com>  Thu, 20 Feb 2025 13:46:58 +0100
+ -- Tobias Heider <me@tobhe.de>  Thu, 20 Feb 2025 14:30:23 +0100
 
 asahi-audio (3.0-1) unstable; urgency=medium
 
