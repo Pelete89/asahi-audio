@@ -1,3 +1,10 @@
+asahi-audio (3.0-3) unstable; urgency=medium
+
+  * Team upload.
+  * Change Architecture to arm64 (from all) (Closes: #1098862)
+
+ -- Andreas Henriksson <andreas@fatal.se>  Tue, 25 Feb 2025 11:27:52 +0100
+
 asahi-audio (3.0-2) unstable; urgency=medium
 
   [ NoisyCoil ]
