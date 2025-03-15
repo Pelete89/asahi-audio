@@ -1,3 +1,11 @@
+asahi-audio (3.1-1) unstable; urgency=medium
+
+  * Team upload.
+  * New upstream release.
+  * Bump required triforce version
+
+ -- Andreas Henriksson <andreas@fatal.se>  Sat, 15 Mar 2025 21:21:10 +0100
+
 asahi-audio (3.0-3) unstable; urgency=medium
 
   * Team upload.
