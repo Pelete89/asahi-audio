@@ -1,3 +1,9 @@
+asahi-audio (3.2-1~bpo24.04.0~asahi0) noble; urgency=medium
+
+  * Backport to Ubuntu 24.04
+
+ -- Tobias Heider <me@tobhe.de>  Wed, 26 Mar 2025 14:48:17 +0100
+
 asahi-audio (3.2-1) unstable; urgency=medium
 
   * Team upload.
