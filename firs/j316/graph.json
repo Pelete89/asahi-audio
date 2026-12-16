@@ -9,12 +9,13 @@
                 "name": "bassex",
                 "control": {
                     "bypass": 0,
-                    "amt": 1.8,
+                    "amt": 1.65,
                     "sat_second": 1.05,
-                    "sat_third": 2.5,
+                    "sat_third": 1.85,
                     "blend": 1.0,
-                    "ceil": 220.0,
-                    "floor": 100.0,
+                    "ceil": 125.0,
+                    "floor": 20.0,
+                    "final_hp": 125.0,
                 }
             },
             {
@@ -49,7 +50,7 @@
                         "/usr/share/asahi-audio/j316/tweeters-192.wav"
                     ],
                     "channel": 0,
-                    "gain": 0.55
+                    "gain": 1.0
                 }
             },
             {
@@ -64,7 +65,7 @@
                         "/usr/share/asahi-audio/j316/tweeters-192.wav"
                     ],
                     "channel": 0,
-                    "gain": 0.55
+                    "gain": 1.0
                 }
             },
             {
@@ -79,7 +80,7 @@
                         "/usr/share/asahi-audio/j316/woofers-192.wav"
                     ],
                     "channel": 0,
-                    "gain": 0.55
+                    "gain": 1.0
                 }
             },
             {
@@ -94,7 +95,7 @@
                         "/usr/share/asahi-audio/j316/woofers-192.wav"
                     ],
                     "channel": 0,
-                    "gain": 0.55
+                    "gain": 1.0
                 }
             },
             {
@@ -124,7 +125,7 @@
                 "control": {
                     "mode": 0,
                     "ce_0": 1,
-                    "sla_0": 5.0,
+                    "sla_0": 0.0,
                     "cr_0": 1.85,
                     "al_0": 0.800,
                     "at_0": 10.0,
@@ -150,7 +151,7 @@
                 "plugin": "http://lsp-plug.in/plugins/lv2/compressor_stereo",
                 "name": "woofer_lim",
                 "control": {
-                    "sla": 5.0,
+                    "sla": 0.250,
                     "al": 1.0,
                     "at": 1.0,
                     "rt": 100.0,
@@ -208,7 +209,7 @@
         "audio.channels": "2",
         "audio.position": ["FL", "FR"],
         "device.api": "dsp",
-        "audio.allowed-rates": [48000, 44100],
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
         "node.virtual": "false",
         "priority.session": 850,
         "state.default-volume": 0.343,
@@ -216,11 +217,13 @@
     },
     "playback.props": {
         "node.name": "effect_output.j316-convolver",
+        "node.description": "MacBook Pro J316 Speakers DSP Out",
+        "media.name": "MacBook Pro J316 Speakers DSP Out",
         "target.object": "alsa_output.platform-sound.RawSpeakers",
         "node.dont-fallback": "true",
         "node.passive": "true",
         "audio.channels": "6",
-        "audio.allowed-rates": [48000, 44100],
-        "audio.position": ["FL", "FR", "RL", "RR", "FC", "LFE"]
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
+        "audio.position": ["AUX0", "AUX1", "AUX2", "AUX3", "AUX4", "AUX5"]
     }
 }

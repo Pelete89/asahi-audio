@@ -70,7 +70,7 @@
                 "plugin": "http://lsp-plug.in/plugins/lv2/compressor_stereo",
                 "name": "woofer_lim",
                 "control": {
-                    "sla": 5.0,
+                    "sla": 0.250,
                     "al": 1.0,
                     "at": 1.0,
                     "rt": 100.0,
@@ -115,7 +115,7 @@
         "media.class": "Audio/Sink",
         "audio.channels": "2",
         "audio.position": ["FL", "FR"],
-        "audio.allowed-rates": [48000, 44100],
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
         "node.virtual": "false",
         "priority.session": 850,
         "state.default-volume": 0.343,
@@ -123,11 +123,13 @@
     },
     "playback.props": {
         "node.name": "effect_output.j375-convolver",
+        "node.description": "Mac Studio Speaker DSP Out",
+        "media.name": "Mac Studio Speaker DSP Out",
         "target.object": "alsa_output.platform-sound.RawSpeakers",
         "node.dont-fallback": "true",
         "node.passive": "true",
         "audio.channels": "2",
-        "audio.allowed-rates": [48000, 44100],
-        "audio.position": ["FL", "FR"]
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
+        "audio.position": ["AUX0", "AUX1"]
     }
 }

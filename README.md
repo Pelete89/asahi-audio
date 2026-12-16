@@ -6,33 +6,29 @@ and in doing so demonstrate that desktop Linux audio can be made fit for purpose
 a little bit of effort.
 
 ### Currently Supported Devices (speakers)
-* MacBook Air (13-inch, M1, 2020)
-* MacBook Air (13-inch, M2, 2022)
-* MacBook Air (15-inch, M2, 2023)
+* MacBook Air (13-inch, M1-M3)
+* MacBook Air (15-inch, M2-M3)
 * MacBook Pro (13-inch, M1/M2, 2020/2022)
-* MacBook Pro (14-inch, M1/M2 Pro/Max, 2021/2023)
-* MacBook Pro (16-inch, M1/M2 Pro/Max, 2021/2023)
-* Mac mini (M1/M2/M2 Pro, 2020/2023)
-* Mac Studio (M1/M2 Max/Ultra, 2022/2023)
+* MacBook Pro (14-inch, M3, M1-M3 Pro/Max)
+* MacBook Pro (16-inch, M1-M3 Pro/Max)
+* Mac mini (M1/M2/M2 Pro)
+* Mac Studio (M1-M3 Max/Ultra)
 
 ### Currently Supported Devices (microphones)
-* MacBook Air (13-inch, M1, 2020)
-* MacBook Air (13-inch, M2, 2023)
-* MacBook Air (15-inch, M2, 2023)
-* MacBook Pro (14-inch, M1/M2 Pro/Max, 2021/2023)
-* MacBook Pro (16-inch, M1/M2 Pro/Max, 2021/2023)
+* MacBook Air (13-inch, M1-M3)
+* MacBook Air (15-inch, M2-M3)
+* MacBook Pro (13-inch, M1/M2, 2020/2022)
+* MacBook Pro (14-inch, M3, M1-M3 Pro/Max)
+* MacBook Pro (16-inch, M1-M3 Pro/Max)
 
 ### Dependencies
 * speakersafetyd
-* linux-asahi 6.12.12-1 or above (see notes)
+* linux-asahi 6.12.12-1 or above (7.1.6-1 for M3)
 * PipeWire 1.0 or above
 * WirePlumber 0.5.2 or above
 * Bankstown 1.1.0 or above
 * Triforce 0.2.0 or above
 * LSP Plugins 1.0.20 or above (only the LV2 set of plugins are used)
-
-**Notes**: Due to a critical bug in lsp-plugins speaker are enabled via
-out-of-tree patches to ensure known fixed LSP plugins are present.
 
 ### Why this is necessary
 Microspeakers are terrible. They are too small to reproduce any substantial bass at all,
@@ -92,3 +88,7 @@ simply unacceptable for anything but the most casual of listening.
 
 We aim to deliver a mostly flat response across the audible range that will faithfully reproduce
 source material without adding an excessive amount of colour.
+
+### Licences
+Versions up to and including 4.2 are provided under the terms of the MIT licence. Code
+checked in thereafter is licenced under the GNU General Public License version 2.

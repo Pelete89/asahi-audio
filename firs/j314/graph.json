@@ -10,12 +10,12 @@
                 "control": {
                     "bypass": 0,
                     "amt": 1.45,
-                    "sat_second": 1.65,
-                    "sat_third": 2.20,
-                    "blend": 1.0,
+                    "sat_second": 1.35,
+                    "sat_third": 2.25,
+                    "blend": 0.67,
                     "ceil": 200.0,
                     "floor": 20.0,
-                    "final_hp": 120.0,
+                    "final_hp": 200.0,
                 }
             },
             {
@@ -125,7 +125,7 @@
                 "control": {
                     "mode": 0,
                     "ce_0": 1,
-                    "sla_0": 5.0,
+                    "sla_0": 0.0,
                     "cr_0": 1.75,
                     "al_0": 0.725,
                     "at_0": 1.0,
@@ -151,7 +151,7 @@
                 "plugin": "http://lsp-plug.in/plugins/lv2/compressor_stereo",
                 "name": "woofer_lim",
                 "control": {
-                    "sla": 5.0,
+                    "sla": 0.250,
                     "al": 1.0,
                     "at": 1.0,
                     "rt": 100.0,
@@ -209,7 +209,7 @@
         "audio.channels": "2",
         "audio.position": ["FL", "FR"],
         "device.api": "dsp",
-        "audio.allowed-rates": [48000, 44100],
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
         "node.virtual": "false",
         "priority.session": 850,
         "state.default-volume": 0.343,
@@ -217,11 +217,13 @@
     },
     "playback.props": {
         "node.name": "effect_output.j314-convolver",
+        "node.description": "MacBook Pro J314 Speakers DSP Out",
+        "media.name": "MacBook Pro J314 Speakers DSP Out",
         "target.object": "alsa_output.platform-sound.RawSpeakers",
         "node.dont-fallback": "true",
         "node.passive": "true",
         "audio.channels": "6",
-        "audio.allowed-rates": [48000, 44100],
-        "audio.position": ["FL", "FR", "RL", "RR", "FC", "LFE"]
+        "audio.allowed-rates": [96000, 88200, 48000, 44100],
+        "audio.position": ["AUX0", "AUX1", "AUX2", "AUX3", "AUX4", "AUX5"]
     }
 }
